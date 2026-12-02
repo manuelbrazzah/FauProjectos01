@@ -1,0 +1,212 @@
+
+.battery-section {
+    padding: 120px 10%;
+    background: linear-gradient(135deg, #101722, #080A0F);
+    overflow: hidden;
+}
+
+.battery-content {
+    max-width: 1150px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+}
+
+/* PAINEL VISUAL */
+
+.battery-visual {
+    min-height: 480px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    border: 1px solid rgba(0, 200, 255, 0.2);
+    border-radius: 24px;
+    background: linear-gradient(145deg, #18243A, #080A0F);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+    animation: batteryFloat 5s ease-in-out infinite;
+}
+
+.battery-glow {
+    position: absolute;
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background: rgba(0, 200, 255, 0.13);
+    filter: blur(80px);
+}
+
+.battery-icon {
+    width: 115px;
+    height: 190px;
+    border: 5px solid var(--primary);
+    border-radius: 18px;
+    padding: 10px;
+    position: relative;
+    z-index: 1;
+    box-shadow: 0 0 35px rgba(0, 200, 255, 0.25);
+}
+
+.battery-icon::before {
+    content: "";
+    position: absolute;
+    width: 38px;
+    height: 9px;
+    background: var(--primary);
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%);
+    border-radius: 5px 5px 0 0;
+}
+
+.battery-level {
+    width: 100%;
+    height: 85%;
+    position: absolute;
+    bottom: 10px;
+    left: 0;
+    border-radius: 8px;
+    background: linear-gradient(to top, #007BFF, #00C8FF, #69E0FF);
+    box-shadow: 0 0 25px rgba(0, 200, 255, 0.4);
+    animation: energyPulse 2s ease-in-out infinite alternate;
+}
+
+.battery-status {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-top: 35px;
+    position: relative;
+}
+
+.battery-visual h3 {
+    color: var(--text-white);
+    font-size: 55px;
+    font-weight: 800;
+    margin: 12px 0;
+    position: relative;
+}
+
+.battery-visual h3 span {
+    color: var(--primary);
+    font-size: 25px;
+}
+
+.battery-visual > p {
+    color: var(--text-gray);
+    font-size: 14px;
+    position: relative;
+}
+
+/* TEXTO E BENEFÍCIOS */
+
+.battery-text h2 {
+    color: var(--text-white);
+    font-size: clamp(36px, 5vw, 55px);
+    font-weight: 800;
+    line-height: 1.15;
+    margin: 25px 0;
+}
+
+.battery-text h2 span {
+    color: var(--primary);
+}
+
+.battery-text > p {
+    color: var(--text-gray);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.battery-benefits {
+    margin-top: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.battery-benefit {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    transition: var(--transition);
+}
+
+.battery-benefit:hover {
+    transform: translateX(8px);
+}
+
+.benefit-number {
+    color: var(--primary);
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.battery-benefit h4 {
+    color: var(--text-white);
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.battery-benefit p {
+    color: var(--text-gray);
+    font-size: 13px;
+}
+
+/* ANIMAÇÕES */
+
+@keyframes batteryFloat {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes energyPulse {
+    from {
+        opacity: 0.8;
+    }
+
+    to {
+        opacity: 1;
+        box-shadow: 0 0 35px rgba(0, 200, 255, 0.6);
+    }
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 850px) {
+    .battery-content {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .battery-visual {
+        min-height: 420px;
+    }
+}
+
+@media (max-width: 650px) {
+    .battery-section {
+        padding: 85px 6%;
+    }
+
+    .battery-visual {
+        min-height: 380px;
+    }
+
+    .battery-text h2 {
+        font-size: 38px;
+    }
+}

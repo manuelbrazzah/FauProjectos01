@@ -1,0 +1,168 @@
+
+.footer {
+    padding: 80px 10% 25px;
+    background: #06080D;
+    border-top: 1px solid rgba(0, 200, 255, 0.15);
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr 1.3fr;
+    gap: 50px;
+    padding-bottom: 65px;
+}
+
+/* MARCA */
+
+.footer-logo {
+    color: var(--text-white);
+    font-size: 30px;
+    font-weight: 900;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.footer-logo span {
+    color: var(--primary);
+}
+
+.footer-brand p {
+    color: var(--text-gray);
+    font-size: 13px;
+    line-height: 1.8;
+    max-width: 260px;
+    margin: 20px 0;
+}
+
+.footer-slogan {
+    color: var(--primary);
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+/* LINKS */
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    color: var(--text-white);
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 25px;
+}
+
+.footer-links a,
+.footer-contact > a {
+    color: var(--text-gray);
+    font-size: 13px;
+    text-decoration: none;
+    margin-bottom: 15px;
+    transition: var(--transition);
+}
+
+.footer-links a:hover,
+.footer-contact > a:hover {
+    color: var(--primary);
+    transform: translateX(4px);
+}
+
+/* CONTACTO */
+
+.footer-contact p {
+    color: var(--text-gray);
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.footer-socials {
+    display: flex;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+.footer-socials a {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid rgba(0, 200, 255, 0.2);
+    border-radius: 50%;
+    color: var(--text-white);
+    font-size: 11px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.footer-socials a:hover {
+    background: var(--primary);
+    color: #080A0F;
+    border-color: var(--primary);
+    transform: translateY(-5px);
+}
+
+/* RODAPÉ INFERIOR */
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding-top: 25px;
+    border-top: 1px solid rgba(255, 255, 255, 0.08);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.footer-bottom p {
+    color: var(--text-gray);
+    font-size: 12px;
+}
+
+.back-top {
+    color: var(--primary);
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    text-decoration: none;
+    transition: var(--transition);
+}
+
+.back-top:hover {
+    color: var(--primary-light);
+}
+
+/* RESPONSIVIDADE */
+
+@media (max-width: 900px) {
+    .footer-content {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 45px;
+    }
+}
+
+@media (max-width: 550px) {
+    .footer {
+        padding: 65px 6% 25px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
